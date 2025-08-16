@@ -1,0 +1,1 @@
+export default function Support(){ return (<div className='card'><h1 className='text-xl font-semibold'>Support</h1><p className='text-sm'>Donate via UPI/Stripe/PayPal integration (placeholder).</p></div>); }

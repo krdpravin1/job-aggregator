@@ -1,0 +1,5 @@
+module.exports = {
+  content: ["./src/app/**/*.{ts,tsx,js,jsx}", "./src/components/**/*.{ts,tsx,js,jsx}"],
+  theme: { extend: { fontFamily: { sans: ["Inter","system-ui","Arial"] } } },
+  plugins: []
+};

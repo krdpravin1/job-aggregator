@@ -1,0 +1,1 @@
+export default function JobCard({job}:{job:any}){ return (<div className="card"><h3 className="text-lg font-semibold">{job.title}</h3><div className="text-sm text-slate-600">{job.company} • {job.location} • {job.source}</div><div className="mt-3"><a href={job.url} target="_blank" className="rounded-xl bg-slate-900 text-white px-4 py-2">Apply ↗</a></div></div>); }

@@ -1,0 +1,1 @@
+'use client'; export default function Filters({onSearch}:{onSearch:(s:any)=>void}){ return (<div className="card"><p className="text-sm">Manual filters (use upload for resume-driven search)</p><div className="flex justify-end"><button onClick={()=>onSearch({})} className="rounded-2xl bg-slate-900 text-white px-4 py-2">Search Jobs</button></div></div>); }

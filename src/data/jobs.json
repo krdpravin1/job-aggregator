@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "title": "Senior Software Engineer",
+    "company": "Stripe",
+    "location": "Remote",
+    "workType": "Remote",
+    "industry": "Fintech",
+    "experience": "Senior",
+    "postedAt": "2025-08-12",
+    "salary": "\u20b960L - \u20b990L",
+    "source": "Company Careers",
+    "url": "https://careers.stripe.com/",
+    "skills": [
+      "TypeScript",
+      "Distributed Systems",
+      "API Design"
+    ]
+  },
+  {
+    "id": "2",
+    "title": "SDE II",
+    "company": "Amazon",
+    "location": "Bangalore",
+    "workType": "Hybrid",
+    "industry": "E-commerce",
+    "experience": "Mid",
+    "postedAt": "2025-08-15",
+    "salary": null,
+    "source": "LinkedIn",
+    "url": "https://www.amazon.jobs/",
+    "skills": [
+      "Java",
+      "AWS",
+      "Microservices"
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Marketing Manager",
+    "company": "ABC Ltd",
+    "location": "Bangalore",
+    "workType": "On-site",
+    "industry": "IT Services",
+    "experience": "Mid",
+    "postedAt": "2025-08-13",
+    "salary": "\u20b920L - \u20b930L",
+    "source": "Naukri",
+    "url": "https://example.com/job/3",
+    "skills": [
+      "Content Strategy",
+      "Demand Gen",
+      "SEO"
+    ]
+  },
+  {
+    "id": "4",
+    "title": "Software Engineer",
+    "company": "Microsoft",
+    "location": "Hyderabad",
+    "workType": "On-site",
+    "industry": "Product",
+    "experience": "Mid",
+    "postedAt": "2025-08-10",
+    "salary": null,
+    "source": "Company Careers",
+    "url": "https://careers.microsoft.com/",
+    "skills": [
+      "C#",
+      ".NET",
+      "Azure"
+    ]
+  },
+  {
+    "id": "5",
+    "title": "Senior Product Manager",
+    "company": "Stripe",
+    "location": "Remote",
+    "workType": "Remote",
+    "industry": "Fintech",
+    "experience": "Senior",
+    "postedAt": "2025-08-11",
+    "salary": null,
+    "source": "Company Careers",
+    "url": "https://careers.stripe.com/",
+    "skills": [
+      "Product Strategy",
+      "Payments",
+      "Data Analysis"
+    ]
+  }
+]

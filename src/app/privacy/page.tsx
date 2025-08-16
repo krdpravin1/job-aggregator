@@ -1,0 +1,1 @@
+export default function Privacy(){ return (<div className='prose max-w-none'><h1>Privacy</h1><p>We delete uploaded files after use.</p></div>); }
